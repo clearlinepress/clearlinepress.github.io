@@ -99,7 +99,7 @@ Clearline Press is an independent US digital publishing house building formula-p
 
 ---
 
-*Disclaimer: Educational bookkeeping templates, household budgeting calculators, career negotiation tools, and communication scripts — not personalized tax, legal, financial or investment advice.*
+*Disclaimers, Privacy & Trademarks: Educational bookkeeping templates, household budgeting calculators, career negotiation tools, and communication scripts — not personalized tax, CPA, legal, or accounting advice. Interactive web calculators run locally in your browser with zero bank logins or tracking cookies; optional digital product checkout is processed via Polar.sh. Clearline Press is an independent US publisher not affiliated with or endorsed by the IRS or any third-party platform or company mentioned; all trademarks belong to their respective owners.*
 
 
 ## Open US Reference Datasets (CC-BY-4.0 · CSV & JSON)
