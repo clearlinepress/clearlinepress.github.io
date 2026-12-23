@@ -1,0 +1,7 @@
+platform,typical_selling_fee_pct,per_order_fixed_fee_usd,includes_tax_shipping_in_1099k_box1a,primary_schedule_c_offsets
+eBay (Most Categories),13.25% - 13.60%,0.40,Yes (reconcile against seller payout report),"Final value fees, promoted listings, buyer refunds, USPS/UPS labels, sold COGS"
+Poshmark,20.00% (or $2.95 under $15),0.00,Yes (gross before Poshmark 20% cut),"20% commission, shipping discounts, returns, sold inventory COGS"
+Etsy,6.50% tx + 3.00% payment,0.25 (+$0.20 listing),Yes (gross orders before Etsy fees),"Listing/transaction/offsite ad fees, refunds, shipping labels, materials COGS"
+Mercari,10.00% seller fee,0.00,Yes (gross sales volume),"Seller fees, shipping labels, canceled/returned orders, sold COGS"
+Whatnot,8.00% + 2.90% processing,0.30,Yes (live auction gross proceeds),"Commission, payment processing, giveaways/shipping supplies, sold COGS"
+TikTok Shop,6.00% - 8.00% referral,0.00,Yes (gross order value),"Referral fees, affiliate creator commissions, refunds, fulfillment labels, COGS"

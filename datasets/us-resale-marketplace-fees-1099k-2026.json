@@ -1,0 +1,52 @@
+{
+  "title": "2026 US Resale Marketplace Fee & Form 1099-K Box 1a Reconciliation Dataset",
+  "publisher": "Clearline Press",
+  "publisher_url": "https://clearlinepress.com/",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "updated": "2026-12-22",
+  "interactive_calculator": "https://reseller.clearlinepress.com/",
+  "records": [
+    {
+      "platform": "eBay (Most Categories)",
+      "typical_selling_fee_pct": "13.25% - 13.60%",
+      "per_order_fixed_fee_usd": "0.40",
+      "includes_tax_shipping_in_1099k_box1a": "Yes (reconcile against seller payout report)",
+      "primary_schedule_c_offsets": "Final value fees, promoted listings, buyer refunds, USPS/UPS labels, sold COGS"
+    },
+    {
+      "platform": "Poshmark",
+      "typical_selling_fee_pct": "20.00% (or $2.95 under $15)",
+      "per_order_fixed_fee_usd": "0.00",
+      "includes_tax_shipping_in_1099k_box1a": "Yes (gross before Poshmark 20% cut)",
+      "primary_schedule_c_offsets": "20% commission, shipping discounts, returns, sold inventory COGS"
+    },
+    {
+      "platform": "Etsy",
+      "typical_selling_fee_pct": "6.50% tx + 3.00% payment",
+      "per_order_fixed_fee_usd": "0.25 (+$0.20 listing)",
+      "includes_tax_shipping_in_1099k_box1a": "Yes (gross orders before Etsy fees)",
+      "primary_schedule_c_offsets": "Listing/transaction/offsite ad fees, refunds, shipping labels, materials COGS"
+    },
+    {
+      "platform": "Mercari",
+      "typical_selling_fee_pct": "10.00% seller fee",
+      "per_order_fixed_fee_usd": "0.00",
+      "includes_tax_shipping_in_1099k_box1a": "Yes (gross sales volume)",
+      "primary_schedule_c_offsets": "Seller fees, shipping labels, canceled/returned orders, sold COGS"
+    },
+    {
+      "platform": "Whatnot",
+      "typical_selling_fee_pct": "8.00% + 2.90% processing",
+      "per_order_fixed_fee_usd": "0.30",
+      "includes_tax_shipping_in_1099k_box1a": "Yes (live auction gross proceeds)",
+      "primary_schedule_c_offsets": "Commission, payment processing, giveaways/shipping supplies, sold COGS"
+    },
+    {
+      "platform": "TikTok Shop",
+      "typical_selling_fee_pct": "6.00% - 8.00% referral",
+      "per_order_fixed_fee_usd": "0.00",
+      "includes_tax_shipping_in_1099k_box1a": "Yes (gross order value)",
+      "primary_schedule_c_offsets": "Referral fees, affiliate creator commissions, refunds, fulfillment labels, COGS"
+    }
+  ]
+}

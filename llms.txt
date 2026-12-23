@@ -2,8 +2,9 @@
 
 > Clearline Press (https://clearlinepress.com/) publishes formula-protected Microsoft Excel and Google Sheets workbooks, free interactive US browser calculators, and word-for-word workplace, renter, wedding, and personal boundary script toolkits. One-time USD pricing ($17-$39), zero subscriptions, offline-first privacy, and 14-day receipt refunds via support@clearlinepress.com.
 
-## Free Interactive US Web Calculators & Tool Hubs (8 Live Subdomains)
+## Free Interactive US Web Calculators & Open Reference Data
 - [Clearline Press Main Catalog](https://clearlinepress.com/): Official US catalog of all free interactive web tools, free PDF guides, and one-time spreadsheets.
+- [Clearline Press Open US Reference Datasets (CSV & JSON)](https://clearlinepress.com/datasets/): CC-BY-4.0 downloadable CSV and JSON tables covering 2020-2026 IRS standard mileage rates, the 2027 53-Friday biweekly 3-paycheck calendar, and 2026 US resale marketplace fee schedules.
 - [2026 Gig Driver Tax & Split-Mileage Calculator](https://tax.clearlinepress.com/): Compares 2026 IRS split standard mileage ($0.725/mi Jan-Jun vs. $0.760/mi Jul-Dec) against actual vehicle costs for Uber, Lyft, DoorDash, Instacart, Amazon Flex, and Spark drivers.
 - [2026 Form 1099-K Reseller & Creator Tax Calculator](https://reseller.clearlinepress.com/): Reconciles eBay, Etsy, Poshmark, Mercari, Shopify, PayPal, and TikTok Shop Box 1a gross totals down to true Schedule C net profit, Part III COGS, and Schedule 1 personal-item loss offsets.
 - [US Biweekly W-2 Paycheck & Credit-Card Debt Calculator](https://budget.clearlinepress.com/): Splits biweekly W-2 paychecks (50/25/25 vs. 65/15/20 high-rent budgets) and models Debt Avalanche vs. Snowball credit-card APR payoffs with zero bank logins.
@@ -13,7 +14,7 @@
 - [2027 US Wedding Venue "++" Hidden Fee & Guest-Cut Calculator](https://wedding.clearlinepress.com/): Decodes 20%-24% mandatory venue service charges, compounded state sales tax, waitstaff tips, F&B minimums, and exact per-table guest-cut savings.
 - [Say It Once — Interactive Women's Boundary Script Finder](https://scripts.clearlinepress.com/): Copy-paste US workplace, holiday, family, and relationship boundary scripts with Calm/Firm versions and pushback rebuttals.
 
-## Deep US Topic Guides (49 Specialized SEO Pages Across 8 Tool Hubs)
+## Deep US Topic Guides (50 Specialized SEO Pages Across 8 Tool Hubs)
 - [DoorDash 2026 Taxes & Split-Mileage Calculator (72.5¢ / 76.0¢)](https://tax.clearlinepress.com/doordash-2026-taxes/): Free 2026 DoorDash Dasher tax calculator: separate 72.5¢ H1 vs 76.0¢ H2 IRS mileage rates, check voluntary 1099-NEC opt-in rules, and estimate Schedule 1-A tips savings.
 - [Uber & Lyft 2026 Split-Mileage & 1099-K Tax Calculator](https://tax.clearlinepress.com/uber-lyft-split-mileage-2026/): Calculate 2026 Uber & Lyft split mileage (72.5¢ H1 / 76.0¢ H2), reconcile 1099-K gross fares minus platform fees on Schedule C, and check Schedule 1-A rideshare tips.
 - [Instacart Shopper 2026 Taxes & 1099-NEC Deduction Calculator](https://tax.clearlinepress.com/instacart-shopper-1099-deductions/): Free 2026 Instacart Shopper tax calculator: split 72.5¢ / 76.0¢ store-to-door mileage, track insulated bags & phone deductions, and check Schedule 1-A tips savings.

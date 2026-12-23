@@ -1,0 +1,10 @@
+tax_year,period_label,effective_start,effective_end,business_rate_usd_per_mile,source_note
+2020,Full Year,2020-01-01,2020-12-31,0.575,IRS Notice 2020-5
+2021,Full Year,2021-01-01,2021-12-31,0.56,IRS Notice 2021-2
+2022,H1 (Jan-Jun),2022-01-01,2022-06-30,0.585,IRS Notice 2022-3
+2022,H2 (Jul-Dec),2022-07-01,2022-12-31,0.625,IRS Announcement 2022-13 (Mid-year fuel adjustment)
+2023,Full Year,2023-01-01,2023-12-31,0.655,IRS Notice 2023-3
+2024,Full Year,2024-01-01,2024-12-31,0.67,IRS Notice 2024-8
+2025,Full Year,2025-01-01,2025-12-31,0.7,IRS Notice 2025-5
+2026,H1 (Jan-Jun),2026-01-01,2026-06-30,0.725,2026 H1 US standard business mileage baseline
+2026,H2 (Jul-Dec),2026-07-01,2026-12-31,0.76,2026 H2 US mid-year business mileage adjustment

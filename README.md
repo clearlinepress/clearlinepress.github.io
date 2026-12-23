@@ -2,7 +2,7 @@
 
 **Official Catalog:** [https://clearlinepress.com/](https://clearlinepress.com/) · **GitHub Pages Directory:** [https://clearlinepress.github.io/](https://clearlinepress.github.io/) · **Support:** `support@clearlinepress.com`
 
-Clearline Press is an independent US digital publishing house building formula-protected Microsoft Excel and Google Sheets workbooks, free client-side US web calculators (`58` live canonical pages), and verbatim workplace, renter, wedding, and boundary script toolkits.
+Clearline Press is an independent US digital publishing house building formula-protected Microsoft Excel and Google Sheets workbooks, free client-side US web calculators (`59` live canonical pages), and verbatim workplace, renter, wedding, and boundary script toolkits.
 
 ## Live Free US Interactive Web Calculators
 
@@ -22,7 +22,7 @@ Clearline Press is an independent US digital publishing house building formula-p
 - [`formulas/us_reference_formulas_2026_2027.py`](https://github.com/clearlinepress/clearlinepress.github.io/blob/main/formulas/us_reference_formulas_2026_2027.py) — Python 3 stdlib reference equations
 - [`formulas/us_reference_formulas_2026_2027.js`](https://github.com/clearlinepress/clearlinepress.github.io/blob/main/formulas/us_reference_formulas_2026_2027.js) — ES module reference equations for browser and Node.js tools
 
-## Complete 58-Page US Calculator & Topic Guide Index
+## Complete 59-Page US Calculator & Topic Guide Index
 
 ### [2026 US Gig Driver Split-Mileage (72.5¢ / 76.0¢) & Schedule C Calculator](https://tax.clearlinepress.com/) (`tax.clearlinepress.com`)
 - [2026 Rideshare & Delivery Driver Tax Rescue Kit](https://tax.clearlinepress.com/)
@@ -100,3 +100,10 @@ Clearline Press is an independent US digital publishing house building formula-p
 ---
 
 *Disclaimer: Educational bookkeeping templates, household budgeting calculators, career negotiation tools, and communication scripts — not personalized tax, legal, financial or investment advice.*
+
+
+## Open US Reference Datasets (CC-BY-4.0 · CSV & JSON)
+
+- Primary Hub: https://clearlinepress.com/datasets/
+- GitHub Pages Mirror: https://clearlinepress.github.io/datasets/
+- Includes: `irs-standard-mileage-rates-2020-2026.{csv,json}`, `us-2027-biweekly-53-friday-paycheck-calendar.{csv,json}`, and `us-resale-marketplace-fees-1099k-2026.{csv,json}` (educational public data only — zero paid files).
